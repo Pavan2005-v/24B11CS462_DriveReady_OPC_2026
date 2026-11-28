@@ -1,0 +1,84 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+ pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and runtime files
+logs/
+*.log
+*.pid
+*.tmp
+*.temp
+
+# Data and generated artifacts
+data/
+datasets/
+outputs/
+results/
+artifacts/
+checkpoints/
+weights/
+models/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.keras
+*.pkl
+*.pickle
+*.joblib
+
+# CSV/JSON generated runtime data (uncomment selectively if needed)
+# *.csv
+# *.json
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Type checking / lint caches
+.mypy_cache/
+.pyre/
+.ruff_cache/
+
+# Local config overrides
+config.local.*
+settings.local.*
