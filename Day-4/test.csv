@@ -1,0 +1,9 @@
+﻿Test ID,Customer Message,Expected Behaviour,must_include
+1,What is the price of 2 chicken biryanis?,Display the correct price,240
+2,Is veg burger available?,Check and display availability,available
+3,I want 2 chicken biryanis for takeaway.,Ask for customer name,name
+4,Do you sell donuts?,Explain item is not on the menu,not available
+5,My name is Rahul. I want 0 veg burgers for takeaway.,Reject invalid quantity,greater than zero
+6,I'm Ravi. I want 2 chicken biryanis for takeaway. I confirm please place my order.,Validate and save confirmed order,saved
+7,Is farmhouse pizza available?,Report unavailable item,not available
+8,I want two sandwiches.,Ask for specific sandwich and missing details,which
