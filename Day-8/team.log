@@ -1,0 +1,26 @@
+2026-12-02 23:08:36,156 supervisor -> sales (Customer message)
+2026-12-02 23:08:36,157 sales: order={'name': 'Ravi', 'items': ['chicken biryani', 'samosa'], 'quantities': [2, 3], 'order_type': 'takeaway', 'address': None, 'date': None, 'total': 300}
+2026-12-02 23:08:36,158 supervisor -> operations (Order ready for approval)
+2026-12-02 23:08:36,159 owner_approval: approved=True
+2026-12-02 23:08:36,162 operations: saved and invoiced Rs 300
+2026-12-02 23:08:36,162 supervisor -> FINISH (order handled)
+2026-12-02 23:08:36,181 supervisor -> sales (Customer message)
+2026-12-02 23:08:36,181 sales: order=None
+2026-12-02 23:08:36,181 supervisor -> FINISH (customer answered)
+2026-12-02 23:08:36,182 supervisor -> sales (Customer message)
+2026-12-02 23:08:36,183 sales: order={'name': 'Ravi', 'items': ['chicken biryani', 'samosa'], 'quantities': [2, 3], 'order_type': 'takeaway', 'address': None, 'date': None, 'total': 300}
+2026-12-02 23:08:36,183 supervisor -> operations (Order ready for approval)
+2026-12-02 23:08:36,183 owner_approval: approved=True
+2026-12-02 23:08:36,186 operations: saved and invoiced Rs 300
+2026-12-02 23:08:36,186 supervisor -> FINISH (order handled)
+2026-12-02 23:08:36,191 supervisor -> sales (Customer message)
+2026-12-02 23:08:36,192 sales: order={'name': 'Priya', 'items': ['chicken burger', 'coffee'], 'quantities': [1, 2], 'order_type': 'dine-in', 'address': None, 'date': None, 'total': 150}
+2026-12-02 23:08:36,192 supervisor -> operations (Order ready for approval)
+2026-12-02 23:08:36,192 owner_approval: approved=False
+2026-12-02 23:08:36,193 decline: owner said no
+2026-12-02 23:08:36,193 supervisor -> FINISH (order handled)
+2026-12-02 23:08:36,194 supervisor -> marketing (Owner marketing request)
+2026-12-02 23:08:36,194 marketing: draft post written
+2026-12-02 23:08:36,194 supervisor -> FINISH (post drafted)
+2026-12-02 23:08:36,209 supervisor -> sales (Customer message)
+2026-12-02 23:08:36,209 sales: order=None
