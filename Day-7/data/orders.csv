@@ -1,0 +1,3 @@
+name,items,quantities,order_type,address,date,total
+Ravi,"chicken biryani, samosa","2, 3",takeaway,,tomorrow,300
+Ananya,"masala dosa, tea","1, 2",dine-in,,,80
