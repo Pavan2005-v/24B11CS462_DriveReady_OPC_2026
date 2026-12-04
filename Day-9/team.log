@@ -1,0 +1,247 @@
+2026-12-04 11:06:07,353 telegram: CampusBite bot polling started
+2026-12-04 11:06:58,608 telegram: CampusBite bot polling started
+2026-12-04 11:06:59,290 Network Retry Loop (Bootstrap Initialize Application): Invalid token. Aborting retry loop.
+Traceback (most recent call last):
+  File "C:\Users\91949\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\_bot.py", line 865, in initialize
+    await self.get_me()
+  File "C:\Users\91949\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_extbot.py", line 2040, in get_me
+    return await super().get_me(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91949\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\_bot.py", line 1005, in get_me
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+  File "C:\Users\91949\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91949\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91949\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91949\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91949\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.InvalidToken: Not Found
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\91949\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "C:\Users\91949\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 136, in do_action
+    await action_cb()
+  File "C:\Users\91949\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_application.py", line 489, in initialize
+    await self.bot.initialize()
+  File "C:\Users\91949\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_extbot.py", line 324, in initialize
+    await super().initialize()
+  File "C:\Users\91949\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\_bot.py", line 868, in initialize
+    raise InvalidToken(f"The token `{self._token}` was rejected by the server.") from exc
+telegram.error.InvalidToken: The token `Telegram_bot_API-9242754712:AAH0FboMdD7hhB_XhRLKF4-O0joU1W2B3b0` was rejected by the server.
+2026-12-04 11:09:42,962 telegram: CampusBite bot polling started
+2026-12-04 11:09:47,495 Application started
+2026-12-04 11:10:16,396 telegram: new request from owner (tid=4c91dfea-7a6f-4ba1-9bdd-6592e95ac474)
+2026-12-04 11:10:17,142 supervisor -> marketing (Owner requests menu)
+2026-12-04 11:10:18,064 marketing: draft post written
+2026-12-04 11:10:18,066 supervisor -> FINISH (post drafted)
+2026-12-04 11:14:36,182 Application is stopping. This might take a moment.
+2026-12-04 11:14:36,193 Application.stop() complete
+2026-12-04 11:19:58,606 telegram: CampusBite bot polling started
+2026-12-04 11:19:59,451 Application started
+2026-12-04 11:20:20,705 telegram: new request from owner (tid=0453f7ca-7bee-4a76-ad1d-f9a9335082e1)
+2026-12-04 11:20:21,504 supervisor -> FINISH (No actionable request detected.)
+2026-12-04 11:20:28,254 telegram: new request from owner (tid=5bbb5f6c-e9e9-4bea-939d-2a361a9acb39)
+2026-12-04 11:20:28,691 supervisor -> FINISH (No actionable request)
+2026-12-04 11:20:36,583 telegram: new request from owner (tid=acaa2135-2460-48ba-a2ec-4e1697d2170b)
+2026-12-04 11:20:37,173 supervisor -> sales (Menu enquiry is a sales request)
+2026-12-04 11:20:38,739 sales: order=None
+2026-12-04 11:20:38,740 supervisor -> FINISH (customer answered)
+2026-12-04 11:21:04,583 telegram: new request from owner (tid=1ae95f1b-e6fe-4b02-81ef-2a466d3a2205)
+2026-12-04 11:21:05,074 supervisor -> sales (Price enquiry about menu item)
+2026-12-04 11:21:06,331 sales: order=None
+2026-12-04 11:21:06,333 supervisor -> FINISH (customer answered)
+2026-12-04 11:21:23,845 telegram: new request from owner (tid=8507b9e8-9b89-49c4-9b9a-aaa37f0c03b0)
+2026-12-04 11:21:24,695 supervisor -> sales (Price enquiry about menu item)
+2026-12-04 11:21:26,323 sales: order=None
+2026-12-04 11:21:26,324 supervisor -> FINISH (customer answered)
+2026-12-04 11:21:37,925 telegram: new request from owner (tid=b2210dd5-1a48-44e7-9579-d2802952c5ce)
+2026-12-04 11:21:38,596 supervisor -> FINISH (No actionable intent detected)
+2026-12-04 11:21:57,022 telegram: new request from owner (tid=fd5af76c-9f12-4e07-9cf2-831a3d0b02da)
+2026-12-04 11:21:57,508 supervisor -> FINISH (No action required)
+2026-12-04 11:22:06,499 telegram: new request from owner (tid=4718bc3c-89bc-4e65-91a8-40ba3326a2b3)
+2026-12-04 11:22:07,131 supervisor -> FINISH (General inquiry not related to menu, marketing, or operations)
+2026-12-04 11:22:26,414 telegram: new request from owner (tid=585cb8c0-d7bd-47a2-b265-c65ff5884f2f)
+2026-12-04 11:22:26,966 supervisor -> marketing (User requests promotional content)
+2026-12-04 11:22:27,706 marketing: draft post written
+2026-12-04 11:22:27,709 supervisor -> FINISH (post drafted)
+2026-12-04 11:22:54,362 telegram: new request from owner (tid=a96b84f4-42d1-4653-a40c-d1e2dc992c7f)
+2026-12-04 11:22:54,836 supervisor -> sales (Enquiry about menu item and discount)
+2026-12-04 11:22:56,184 sales: order=None
+2026-12-04 11:22:56,186 supervisor -> FINISH (customer answered)
+2026-12-04 11:23:06,488 telegram: new request from owner (tid=ecaeb52a-74bd-4ef6-acb6-918fa62c2f54)
+2026-12-04 11:23:07,113 supervisor -> sales (User wants to order chicken biryani with discount)
+2026-12-04 11:23:08,182 sales: order=None
+2026-12-04 11:23:08,184 supervisor -> FINISH (customer answered)
+2026-12-04 11:26:05,992 telegram: new request from owner (tid=cc6b33ea-30a9-49b6-9dad-f35b8fef1a5b)
+2026-12-04 11:26:06,627 supervisor -> FINISH (Greeting only)
+2026-12-04 11:27:06,324 telegram: new request from customer (tid=31fea328-e188-4600-a279-74903e2f55ed)
+2026-12-04 11:27:06,949 supervisor -> sales (Menu enquiry is a sales request)
+2026-12-04 11:27:08,481 sales: order=None
+2026-12-04 11:27:08,481 supervisor -> FINISH (customer answered)
+2026-12-04 11:27:22,268 telegram: new request from customer (tid=0ead189a-7ffe-4346-b0b6-fa121c83702a)
+2026-12-04 11:27:22,840 supervisor -> sales (Order request with no existing order)
+2026-12-04 11:27:24,004 sales: order=None
+2026-12-04 11:27:24,006 supervisor -> FINISH (customer answered)
+2026-12-04 11:27:39,392 telegram: new request from customer (tid=3234fb44-6890-4961-90d1-f8cbe60ae33a)
+2026-12-04 11:27:40,784 supervisor -> sales (User wants to place a takeaway order.)
+2026-12-04 11:27:41,606 sales: order=None
+2026-12-04 11:27:41,608 supervisor -> FINISH (customer answered)
+2026-12-04 11:28:00,035 telegram: new request from customer (tid=5ec9c222-1b2d-4570-8125-2c18611380fa)
+2026-12-04 11:28:00,511 supervisor -> sales (User is placing an order for chicken biryani)
+2026-12-04 11:28:02,041 sales: order=None
+2026-12-04 11:28:02,043 supervisor -> FINISH (customer answered)
+2026-12-04 11:28:47,373 telegram: new request from customer (tid=525d48e3-3197-4ab9-8df7-a75ba9352fb3)
+2026-12-04 11:28:47,874 supervisor -> sales (Order request without items)
+2026-12-04 11:28:48,958 sales: order=None
+2026-12-04 11:28:48,960 supervisor -> FINISH (customer answered)
+2026-12-04 11:29:00,153 telegram: new request from customer (tid=ef864f9c-0d57-4729-8255-3467fc48a7c9)
+2026-12-04 11:29:00,777 supervisor -> sales (User is placing an order)
+2026-12-04 11:29:02,900 sales: order=None
+2026-12-04 11:29:02,906 supervisor -> FINISH (customer answered)
+2026-12-04 11:29:13,110 telegram: new request from customer (tid=afb287f3-9524-4f7e-bdda-95e330d2d7eb)
+2026-12-04 11:29:13,772 supervisor -> sales (User is asking about a menu item)
+2026-12-04 11:29:15,070 sales: order check rejected or failed (Error code: 400 - {'error': {'message': "Tool call validation failed: tool call validation failed: attempted to call tool 'json' which was not in request.tools", 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': '{"name": "json", "arguments": {"complete":false,"order":null}}'}})
+2026-12-04 11:29:15,073 sales: order=None
+2026-12-04 11:29:15,075 supervisor -> FINISH (customer answered)
+2026-12-04 11:29:39,716 telegram: new request from customer (tid=46547bda-3f8c-4230-85e8-7154364bf82a)
+2026-12-04 11:29:40,620 supervisor -> sales (User is placing a new takeaway order.)
+2026-12-04 11:29:41,719 sales: order=None
+2026-12-04 11:29:41,720 supervisor -> FINISH (customer answered)
+2026-12-04 11:30:03,798 telegram: new request from customer (tid=62723d86-c81a-4395-8bd2-b414643e31dd)
+2026-12-04 11:30:04,221 supervisor -> sales (Order placement request)
+2026-12-04 11:30:06,123 sales: order check rejected or failed (1 validation error for OrderCheck
+order.items
+  Value error, 'biryani' is not on the CampusBite menu. [type=value_error, input_value=['biryani'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/value_error)
+2026-12-04 11:30:06,134 sales: order=None
+2026-12-04 11:30:06,135 supervisor -> FINISH (customer answered)
+2026-12-04 11:30:17,234 telegram: new request from customer (tid=ef252e1e-ac22-4ca5-991e-3f67a108f543)
+2026-12-04 11:30:18,122 supervisor -> sales (User is placing a new order for chicken biryani takeaway.)
+2026-12-04 11:30:20,699 sales: order={'name': 'Pavan', 'items': ['chicken biryani'], 'quantities': [1], 'order_type': 'takeaway', 'address': None, 'date': None, 'total': 120}
+2026-12-04 11:30:21,265 supervisor -> operations (Order exists and not processed yet)
+2026-12-04 11:30:22,137 telegram: approval buttons sent to owner (tid=ef252e1e-ac22-4ca5-991e-3f67a108f543)
+2026-12-04 11:30:32,037 owner_approval: approved=True
+2026-12-04 11:30:34,302 Sheets failed; saved to CSV instead
+Traceback (most recent call last):
+  File "C:\Users\91949\AppData\Local\Programs\Python\Python311\Lib\site-packages\gspread\spreadsheet.py", line 327, in worksheet
+    item = finditem(
+           ^^^^^^^^^
+  File "C:\Users\91949\AppData\Local\Programs\Python\Python311\Lib\site-packages\gspread\utils.py", line 224, in finditem
+    return next(item for item in seq if func(item))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+StopIteration
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\91949\OneDrive\Attachments\Documents\6th - Semester\THUB\OPC\Day-9\tools.py", line 172, in save_order
+    sheet = _get_sheet()
+            ^^^^^^^^^^^^
+  File "C:\Users\91949\OneDrive\Attachments\Documents\6th - Semester\THUB\OPC\Day-9\tools.py", line 126, in _get_sheet
+    _sheet = spreadsheet.worksheet(ws_name) if ws_name else spreadsheet.sheet1
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91949\AppData\Local\Programs\Python\Python311\Lib\site-packages\gspread\spreadsheet.py", line 333, in worksheet
+    raise WorksheetNotFound(title)
+gspread.exceptions.WorksheetNotFound: CampusBite orders
+2026-12-04 11:30:34,320 csv: order backup saved for Pavan
+2026-12-04 11:30:37,497 gmail: sent 'CampusBite Invoice: Pavan · Rs 120'
+2026-12-04 11:30:37,499 operations: saved and invoiced Rs 120
+2026-12-04 11:30:37,500 supervisor -> FINISH (order handled)
+2026-12-04 11:30:37,501 telegram: owner approved order (tid=ef252e1e-ac22-4ca5-991e-3f67a108f543)
+2026-12-04 11:31:10,266 telegram: new request from owner (tid=3cd08ba8-178a-4246-8d44-224d89061549)
+2026-12-04 11:31:10,903 supervisor -> sales (Menu enquiry)
+2026-12-04 11:31:12,069 sales: order=None
+2026-12-04 11:31:12,070 supervisor -> FINISH (customer answered)
+2026-12-04 11:31:19,627 telegram: new request from owner (tid=ca9a76cc-57ff-4594-afd0-cd3e2c9695e1)
+2026-12-04 11:31:20,280 supervisor -> sales (Timings enquiry is a sales request)
+2026-12-04 11:31:21,697 sales: order check rejected or failed (Error code: 400 - {'error': {'message': "Tool call validation failed: tool call validation failed: attempted to call tool 'json' which was not in request.tools", 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': '{"name": "json", "arguments": {"complete":false,"order":null}}'}})
+2026-12-04 11:31:21,697 sales: order=None
+2026-12-04 11:31:21,699 supervisor -> FINISH (customer answered)
+2026-12-04 11:31:27,424 telegram: new request from owner (tid=d8285a7c-3bd0-4159-b5ff-e58fed85325d)
+2026-12-04 11:31:28,449 supervisor -> sales (User is asking about cafeteria hours for tomorrow)
+2026-12-04 11:31:29,813 sales: order=None
+2026-12-04 11:31:29,814 supervisor -> FINISH (customer answered)
+2026-12-04 11:33:14,641 telegram: new request from customer (tid=f876d4f4-787a-4778-b0ee-a99faf859a12)
+2026-12-04 11:33:15,243 supervisor -> sales (Menu enquiry)
+2026-12-04 11:33:16,644 sales: order=None
+2026-12-04 11:33:16,645 supervisor -> FINISH (customer answered)
+2026-12-04 11:33:36,085 telegram: new request from customer (tid=a6a66023-5a92-41c1-a3f7-e4c8bb845cfb)
+2026-12-04 11:33:36,801 supervisor -> sales (New order request)
+2026-12-04 11:33:38,393 sales: order={'name': 'Pavan', 'items': ['chicken biryani'], 'quantities': [1], 'order_type': 'takeaway', 'address': None, 'date': None, 'total': 120}
+2026-12-04 11:33:38,934 supervisor -> operations (Order present and not processed)
+2026-12-04 11:33:39,949 telegram: approval buttons sent to owner (tid=a6a66023-5a92-41c1-a3f7-e4c8bb845cfb)
+2026-12-04 11:33:45,395 owner_approval: approved=True
+2026-12-04 11:33:47,777 sheets: row added for Pavan
+2026-12-04 11:33:51,293 gmail: sent 'CampusBite Invoice: Pavan · Rs 120'
+2026-12-04 11:33:51,294 operations: saved and invoiced Rs 120
+2026-12-04 11:33:51,296 supervisor -> FINISH (order handled)
+2026-12-04 11:33:51,298 telegram: owner approved order (tid=a6a66023-5a92-41c1-a3f7-e4c8bb845cfb)
+2026-12-04 11:34:27,452 telegram: new request from customer (tid=ef96dd02-9fe1-4176-97f2-8066201be07b)
+2026-12-04 11:34:28,252 supervisor -> sales (User is placing a new order for delivery.)
+2026-12-04 11:34:29,949 sales: order=None
+2026-12-04 11:34:29,950 supervisor -> FINISH (customer answered)
+2026-12-04 11:35:03,075 telegram: new request from customer (tid=af145f5f-9c7c-441c-8502-6da348b24861)
+2026-12-04 11:35:03,716 supervisor -> sales (Enquiry about a menu item)
+2026-12-04 11:35:05,484 sales: order=None
+2026-12-04 11:35:05,486 supervisor -> FINISH (customer answered)
+2026-12-04 11:35:31,177 telegram: new request from customer (tid=7a5b6125-bbff-4cae-8271-3b9d8bccd454)
+2026-12-04 11:35:31,886 supervisor -> sales (User is placing a new order.)
+2026-12-04 11:35:33,798 sales: order=None
+2026-12-04 11:35:33,800 supervisor -> FINISH (customer answered)
+2026-12-04 11:35:42,216 telegram: new request from customer (tid=b42225ff-0f97-42e1-a1f8-6c72dd19a679)
+2026-12-04 11:35:42,856 supervisor -> sales (Enquiry about campus delivery)
+2026-12-04 11:35:45,257 sales: order=None
+2026-12-04 11:35:45,259 supervisor -> FINISH (customer answered)
+2026-12-04 11:35:52,603 telegram: new request from customer (tid=3b2ddbb1-e741-4707-b7af-1cc6f4ffd071)
+2026-12-04 11:35:53,720 supervisor -> FINISH (No actionable request detected; user only responded with 'Yes' and no order or marketing content needed.)
+2026-12-04 11:36:05,883 telegram: new request from customer (tid=69b302f8-8805-4c80-9197-84f57b01e5f7)
+2026-12-04 11:36:06,253 supervisor -> sales (User wants to place an order but no order exists yet)
+2026-12-04 11:36:07,407 sales: order=None
+2026-12-04 11:36:07,409 supervisor -> FINISH (customer answered)
+2026-12-04 11:36:50,774 telegram: new request from customer (tid=7c0c30ef-c276-48fe-9fe4-6e9cfe61a7a6)
+2026-12-04 11:36:51,579 supervisor -> sales (Order placement request)
+2026-12-04 11:36:53,166 sales: order=None
+2026-12-04 11:36:53,168 supervisor -> FINISH (customer answered)
+2026-12-04 11:37:52,261 telegram: new request from customer (tid=76207bee-9620-4f6f-a72a-2fd344f6b079)
+2026-12-04 11:37:53,128 supervisor -> sales (Order request)
+2026-12-04 11:37:54,516 sales: order check rejected or failed (1 validation error for OrderCheck
+order.items
+  Value error, 'chicken' is not on the CampusBite menu. [type=value_error, input_value=['chicken'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/value_error)
+2026-12-04 11:37:54,517 sales: order=None
+2026-12-04 11:37:54,519 supervisor -> FINISH (customer answered)
+2026-12-04 11:38:02,070 telegram: new request from customer (tid=064a90ae-8967-45ed-a491-ddfd8037f2d3)
+2026-12-04 11:38:02,809 supervisor -> sales (User is asking about a menu item)
+2026-12-04 11:38:04,392 sales: order=None
+2026-12-04 11:38:04,394 supervisor -> FINISH (customer answered)
+2026-12-04 11:38:19,501 telegram: new request from customer (tid=0483b858-864b-46d2-8f4d-9cc5f5c71991)
+2026-12-04 11:38:20,073 supervisor -> sales (User is placing an order)
+2026-12-04 11:38:21,562 sales: order=None
+2026-12-04 11:38:21,564 supervisor -> FINISH (customer answered)
+2026-12-04 11:38:30,228 telegram: new request from customer (tid=a353688e-abf3-4b1c-9648-60a9b9e560eb)
+2026-12-04 11:38:30,665 supervisor -> sales (Menu enquiry about chicken biryani)
+2026-12-04 11:38:32,369 sales: order=None
+2026-12-04 11:38:32,371 supervisor -> FINISH (customer answered)
+2026-12-04 11:38:49,611 telegram: new request from customer (tid=bbf5c9cf-f22b-4d7e-a498-6e57a14fb356)
+2026-12-04 11:38:50,513 supervisor -> sales (Order placement request)
+2026-12-04 11:38:52,433 sales: order={'name': 'Pavan', 'items': ['chicken biryani'], 'quantities': [1], 'order_type': 'takeaway', 'address': None, 'date': None, 'total': 120}
+2026-12-04 11:38:53,018 supervisor -> operations (Order is complete and unprocessed)
+2026-12-04 11:38:53,858 telegram: approval buttons sent to owner (tid=bbf5c9cf-f22b-4d7e-a498-6e57a14fb356)
+2026-12-04 11:38:57,188 owner_approval: approved=True
+2026-12-04 11:38:58,299 sheets: row added for Pavan
+2026-12-04 11:39:01,681 gmail: sent 'CampusBite Invoice: Pavan · Rs 120'
+2026-12-04 11:39:01,681 operations: saved and invoiced Rs 120
+2026-12-04 11:39:01,683 supervisor -> FINISH (order handled)
+2026-12-04 11:39:01,686 telegram: owner approved order (tid=bbf5c9cf-f22b-4d7e-a498-6e57a14fb356)
